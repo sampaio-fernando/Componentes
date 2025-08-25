@@ -9,12 +9,13 @@ function Capturar(){
     return(
         <View>
             <TextInput 
-            placeholder="Digite aqui..."
+            placeholder="Digite algo aqui..."
             value={mensagem}
             onChangeText={setMensagem}
             />
 
-            <Text>Você digitou: {mensagem}</Text>
+            <Text>{mensagem === ('') ? 'Nada digitado ainda...' : `Você digitou: ${mensagem}`}</Text>
+            {/* if else reduzido */}
             <Button onPress={limpar} title="Limpar"></Button>  
         </View>
     );
